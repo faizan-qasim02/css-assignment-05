@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.navbar {
+    background-color: #333333;
+    padding: 10px 20px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar li {
+    margin-right: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: #cccccc;
+}
+
+.content {
+    padding: 40px 20px;
+}
+
+.content h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #2c3e50;
+}
+
+.content p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #7f8c8d;
+}
